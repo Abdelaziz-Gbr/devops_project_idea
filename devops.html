@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Early Alert & Self-Healing System</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      text-align: center;
+      padding: 6rem 1rem;
+      background: linear-gradient(135deg, #1e293b, #334155);
+      position: relative;
+      overflow: hidden;
+    }
+    header h1 {
+      font-size: 3rem;
+      color: #38bdf8;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s ease-out forwards;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #94a3b8;
+      max-width: 700px;
+      margin: 1rem auto 0;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.4s ease-out forwards;
+    }
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background-color: #1e293b;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      color: #38bdf8;
+      border-left: 4px solid #38bdf8;
+      padding-left: 0.5rem;
+    }
+    ul {
+      list-style: square inside;
+      color: #cbd5e1;
+    }
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+    .tech-item {
+      background-color: #334155;
+      border-radius: 8px;
+      padding: 1rem;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+    .tech-item:hover {
+      transform: translateY(-5px);
+      background-color: #3b82f6;
+      color: #fff;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #94a3b8;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      padding: 0.8rem;
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: #e2e8f0;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#tech">Technologies</a>
+    <a href="#vision">Vision</a>
+  </nav>
+
+  <header>
+    <h1>Smart Early Alert & Self-Healing DevOps System</h1>
+    <p>An AI-powered system that detects anomalies in Kubernetes clusters, alerts DevOps teams, and automatically runs healing scripts to maintain stability.</p>
+  </header>
+
+  <section id="overview">
+    <h2>💡 Project Overview</h2>
+    <p>
+      This system collects logs and metrics from Kubernetes pods and services, analyzes them using machine learning, and predicts potential failures before they happen. It then alerts the DevOps team via Slack or Telegram, and can even execute self-healing scripts to fix common issues automatically.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2>⚙️ Key Features</h2>
+    <ul>
+      <li>Real-time log and metric collection from Kubernetes clusters</li>
+      <li>AI-based anomaly detection and trend analysis</li>
+      <li>Automatic alerting via Slack or Telegram bots</li>
+      <li>Auto-remediation using predefined shell scripts or playbooks</li>
+      <li>Usage analytics and resource optimization insights</li>
+      <li>Dashboard for live system health and performance</li>
+    </ul>
+  </section>
+
+  <section id="architecture">
+    <h2>🏗️ Architecture Overview</h2>
+    <p>
+      The architecture combines monitoring, AI, and automation layers:
+    </p>
+    <ul>
+      <li><strong>Data Collection:</strong> Fluent Bit, Loki, Prometheus</li>
+      <li><strong>AI Analysis Engine:</strong> Python + scikit-learn + Prophet</li>
+      <li><strong>Alerting:</strong> Slack/Telegram integration</li>
+      <li><strong>Auto-Healing:</strong> Kubernetes jobs running fix scripts</li>
+      <li><strong>Visualization:</strong> Grafana or React-based dashboard</li>
+    </ul>
+    <p style="text-align:center; color:#94a3b8;">
+      [Diagram Placeholder – Architecture Flow Here]
+    </p>
+  </section>
+
+  <section id="tech">
+    <h2>🧠 Technologies Used</h2>
+    <div class="tech-grid">
+      <div class="tech-item">Kubernetes</div>
+      <div class="tech-item">Prometheus</div>
+      <div class="tech-item">Loki</div>
+      <div class="tech-item">Python</div>
+      <div class="tech-item">Slack API</div>
+      <div class="tech-item">Telegram Bot API</div>
+      <div class="tech-item">Grafana</div>
+      <div class="tech-item">Docker</div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <h2>🚀 Vision</h2>
+    <p>
+      The goal of this project is to provide a smart, proactive monitoring solution that not only identifies issues but also acts to fix them before they impact system availability — making Kubernetes clusters more resilient and autonomous.
+    </p>
+  </section>
+
+  <footer>
+    <p>Created by Abdelaziz Gbr | <a href="https://github.com/Abdelaziz-Gbr">GitHub</a> | 2025</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll('section');
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < triggerBottom) {
+          sec.classList.add('visible');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
